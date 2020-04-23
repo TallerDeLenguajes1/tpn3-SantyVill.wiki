@@ -1,0 +1,4 @@
+2) Wiki es un sistema de trabajo informático utilizado en los sitios web, cuyos contenidos pueden ser editados por múltiples usuarios. Un wiki sirve para crear una pagina web de forma rápida y eficaz. Permite de forma muy sencilla incluir textos, hipertextos, documentos digitales, enlaces y demás.
+
+3) La diferencia entre las memoria estática y dinámica es que en el caso de la primera, la asignación se produce durante el compilado y la información se guarda de forma secuencial. El espacio para la memoria dinámica se puede asignar durante la ejecución y la información se guarda de forma aleatoria. 
+La memoria estática se debe usar cuando conocemos el tamaño de la variable, por el contrario, cuando el tamaño de la variable es desconocida, se debe usar la memoria dinámica.
